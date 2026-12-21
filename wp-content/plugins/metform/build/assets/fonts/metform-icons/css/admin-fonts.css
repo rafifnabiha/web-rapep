@@ -1,9 +1,9 @@
 @font-face {
   font-family: 'metform';
   src:
-    url('http://web=rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.ttf?eis82y') format('truetype'),
-    url('http://web=rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.woff?eis82y') format('woff'),
-    url('http://web=rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.svg?eis82y#metform') format('svg');
+    url('http://web-rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.ttf?eis82y') format('truetype'),
+    url('http://web-rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.woff?eis82y') format('woff'),
+    url('http://web-rapep.vercel.app/wp-content/plugins/metform/build/assets/fonts/metform-icons/fonts/metform.svg?eis82y#metform') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
