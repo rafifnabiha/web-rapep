@@ -1,0 +1,875 @@
+{
+    "manifest_version": "1.0.19",
+    "title": "Esreb - Car and Motorcycle Wash Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "http:\/\/astylers.com\/esreb",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Contact",
+            "screenshot": "screenshots\/form-contact.jpg",
+            "source": "templates\/form-contact.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/form-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Features",
+            "screenshot": "screenshots\/features.jpg",
+            "source": "templates\/features.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/features\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Work",
+            "screenshot": "screenshots\/our-work.jpg",
+            "source": "templates\/our-work.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/our-work\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home Two",
+            "screenshot": "screenshots\/home-two.jpg",
+            "source": "templates\/home-two.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/home-two\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "http:\/\/astylers.com\/esreb\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.2.5",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.2",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "Image Hover Effects - Elementor Addon",
+            "version": "1.3.4",
+            "file": "image-hover-effects-addon-for-elementor\/image-hover-effects-addon-for-elementor.php",
+            "author": "Blocksera"
+        },
+        {
+            "name": "MetForm",
+            "version": "1.5.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "image0901.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image0901-800x277.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 160310,
+            "dimensions": [
+                2406,
+                833
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/carwash-worker-cleans-seats-with-steam-cleaner-NPY8BSC"
+        },
+        {
+            "filename": "image987.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image987.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 35209,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/female-washer-with-brush-cleans-wheel-car-wash-GH5DUJE"
+        },
+        {
+            "filename": "image846.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image846.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                }
+            ],
+            "filesize": 180075,
+            "dimensions": [
+                680,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/woman-washing-her-urban-bike-in-carwash-UAKWDLM"
+        },
+        {
+            "filename": "footers-e1626312923912.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/footers-800x408.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 22238,
+            "dimensions": [
+                2000,
+                1021
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "image5207.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image5207-800x374.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 121964,
+            "dimensions": [
+                1795,
+                839
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/carwash-worker-cleans-seats-with-steam-cleaner-NPY8BSC"
+        },
+        {
+            "filename": "logo-logo.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/logo-logo.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 17585,
+            "dimensions": [
+                610,
+                175
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/cleaning-planet-logo-NYB2N2W"
+        },
+        {
+            "filename": "image849.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image849.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 180124,
+            "dimensions": [
+                680,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/black-car-in-automatic-car-wash-MBNMLUB"
+        },
+        {
+            "filename": "image887.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image887.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 172195,
+            "dimensions": [
+                680,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/woman-washing-her-urban-bike-in-carwash-UAKWDLM"
+        },
+        {
+            "filename": "image972.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image972.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 30225,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/carwash-worker-cleans-salon-with-steam-cleaner-PDGAV8R"
+        },
+        {
+            "filename": "404page.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/404page.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 13407,
+            "dimensions": [
+                209,
+                191
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/error-404-web-header-RYCMT8A"
+        },
+        {
+            "filename": "404.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/404.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 11926,
+            "dimensions": [
+                159,
+                229
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/error-404-web-header-RYCMT8A"
+        },
+        {
+            "filename": "icon3.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon3.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7310,
+            "dimensions": [
+                97,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "icon5.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon5.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4066,
+            "dimensions": [
+                115,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "icon2.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon2.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4389,
+            "dimensions": [
+                83,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "icon4.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon4.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2212,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "icon6.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon6.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5639,
+            "dimensions": [
+                113,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "icon.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/icon.png",
+            "templates": [
+                {
+                    "source": "templates\/features.json",
+                    "name": "Features"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3841,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/line-icons-S66ZM6?_ga=2.143947445.1694166481.1626168443-164203117.1588219487"
+        },
+        {
+            "filename": "quote.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/quote.png",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                }
+            ],
+            "filesize": 4797,
+            "dimensions": [
+                189,
+                162
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/quotes-collection-set-of-vector-web-elements-9XYKUHF"
+        },
+        {
+            "filename": "image1017.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image1017-800x1235.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 334402,
+            "dimensions": [
+                850,
+                1312
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/car-wash-suds-XX3RU6B"
+        },
+        {
+            "filename": "image1002.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image1002.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 28306,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/washing-black-car-with-active-foam-car-wash-with-s-2E7VZRD"
+        },
+        {
+            "filename": "image942.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image942.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 44200,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/man-rinsing-his-motorcycle-5C5KHPM"
+        },
+        {
+            "filename": "image917.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image917.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 34406,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/man-wiping-off-foam-from-motorcycle-PLS2YUT"
+        },
+        {
+            "filename": "image902.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image902.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-work.json",
+                    "name": "Our Work"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 35172,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/car-with-turned-on-backlights-standing-in-car-wash-2A4L5YL"
+        },
+        {
+            "filename": "image820.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image820-800x555.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                }
+            ],
+            "filesize": 199089,
+            "dimensions": [
+                1200,
+                833
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/car-service-shop-JTVAB7Z"
+        },
+        {
+            "filename": "image839.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/image839-800x555.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-two.json",
+                    "name": "Home Two"
+                }
+            ],
+            "filesize": 202632,
+            "dimensions": [
+                1200,
+                833
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/woman-washing-her-urban-bike-in-carwash-UAKWDLM"
+        },
+        {
+            "filename": "asdfa.jpg",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/asdfa.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 165055,
+            "dimensions": [
+                680,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/car-service-shop-JTVAB7Z"
+        },
+        {
+            "filename": "footer-e1626313017802.png",
+            "thumbnail_url": "http:\/\/astylers.com\/esreb\/wp-content\/uploads\/2021\/07\/footer-800x408.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 28853,
+            "dimensions": [
+                2000,
+                1021
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
